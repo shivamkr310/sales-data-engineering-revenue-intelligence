@@ -155,3 +155,8 @@ Recommended KPIs include won revenue, opportunity value, opportunity count, and 
 ## Scope and limitations
 
 This is a portfolio-scale demonstration, not a production sales platform. Cloud upload and dashboard publication require Google Cloud/Looker Studio access. No client results, cost savings, or query-performance improvements are claimed. Potential extensions include incremental loads, dbt models, scheduled orchestration, and query-cost benchmarking.
+
+
+## Additional analysis module: customer retention
+
+A separate exploratory analysis is included under `analysis/customer_retention/`. It generates a fictional order dataset and produces monthly, category, customer RFM, and repeat-purchase summaries. See [the module guide](analysis/customer_retention/README.md) for its run instructions and metric definitions.
